@@ -1,0 +1,101 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background-color: #121212;
+  color: #f0f0f0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 40px;
+}
+
+.container-principal {
+  width: 100%;
+  max-width: 1200px;
+  text-align: center;
+}
+
+h1 {
+  font-size: 2.8em;
+  color: #4caf50;
+  margin-bottom: 10px;
+}
+
+.subtitulo {
+  font-size: 1.2em;
+  color: #cccccc;
+  margin-bottom: 50px;
+}
+
+.container-equipe {
+  position: relative;
+  width: 100%;
+  max-width: 280px;
+  height: 380px;
+  margin: 0 auto;
+}
+
+.card-membro {
+  background-color: #1e1e1e;
+  border-radius: 15px;
+  width: 280px;
+  height: 380px;
+  padding: 25px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+  text-align: center;
+  position: absolute;
+  top: 0;
+  left: 0;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(20px);
+}
+
+.foto-membro {
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin: 0 auto 20px;
+  border: 5px solid #4caf50;
+}
+
+.card-membro h3 {
+  font-size: 1.6em;
+  color: #f0f0f0;
+  margin-bottom: 5px;
+}
+
+.card-membro .funcao {
+  font-size: 1em;
+  color: #4caf50;
+  font-weight: 500;
+}
+
+.link-voltar {
+  display: inline-block;
+  margin-top: 50px;
+  padding: 12px 25px;
+  background-color: #4caf50;
+  color: #121212;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 8px;
+  transition: background-color 0.3s;
+}
+
+.link-voltar:hover {
+  background-color: #5dcf62;
+}
+
+.funcao {
+  font-size: 1em;
+  color: #4caf50;
+  font-weight: 500;
+}

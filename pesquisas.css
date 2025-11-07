@@ -1,0 +1,110 @@
+/* ARQUIVO: pesquisa.css */
+/* Estilo para todas as páginas de pesquisa (controle, incentivo, contexto) */
+
+/* Estilos Base */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background-color: #121212;
+  color: #f0f0f0;
+  line-height: 1.7; /* Melhora a legibilidade */
+}
+
+/* --- Barra de Navegação (a mesma do index.html) --- */
+.navbar-principal {
+  background-color: #1a1a1a;
+  padding: 15px 0;
+  border-bottom: 2px solid #4caf50;
+  width: 100%;
+}
+
+.navbar-principal ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+}
+
+.navbar-principal a {
+  color: #f0f0f0;
+  text-decoration: none;
+  font-size: 1.1em;
+  font-weight: 500;
+  padding: 5px 10px;
+  border-radius: 5px;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+.navbar-principal a:hover,
+.navbar-principal a.active {
+  background-color: #4caf50;
+  color: #121212;
+}
+
+/* --- Conteúdo da Página de Pesquisa --- */
+.container-pesquisa {
+  max-width: 900px;
+  margin: 40px auto; /* Espaçamento superior/inferior e centralizado */
+  padding: 30px;
+  background-color: #1e1e1e;
+  border-radius: 15px;
+  box-shadow: 0 8px 15px rgba(0, 0, 0, 0.4);
+}
+
+.container-pesquisa h1 {
+  font-size: 2.8em;
+  color: #4caf50;
+  border-bottom: 3px solid #2e8b57;
+  padding-bottom: 10px;
+  margin-bottom: 20px;
+}
+
+.container-pesquisa h2 {
+  font-size: 2em;
+  color: #f0f0f0;
+  margin-top: 30px;
+  margin-bottom: 15px;
+}
+
+.container-pesquisa h3 {
+  font-size: 1.5em;
+  color: #ffce56;
+  margin-top: 25px;
+  margin-bottom: 10px;
+}
+
+.container-pesquisa p {
+  font-size: 1.1em;
+  color: #cccccc;
+  margin-bottom: 20px;
+}
+
+.container-pesquisa ul {
+  list-style-type: disc;
+  margin-left: 40px;
+  margin-bottom: 20px;
+  color: #cccccc;
+}
+
+.container-pesquisa ul li {
+  font-size: 1.1em;
+  margin-bottom: 10px;
+}
+
+.ponto-chave {
+  background-color: #2a2a2a;
+  border-left: 5px solid #4caf50;
+  padding: 15px;
+  margin: 20px 0;
+  border-radius: 5px;
+}
+
+.ponto-chave p {
+  margin-bottom: 0;
+  font-style: italic;
+}

@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>
+      Políticas de Controle e Incentivo a Natalidade no Mundo - Geografia
+    </title>
+    <link rel="stylesheet" href="style.css" />
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollToPlugin.min.js"></script>
+  </head>
+  <body>
+    <nav class="navbar-principal">
+      <ul>
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="definicao-politicas.html">O que são</a></li>
+        <li><a href="apresentacoes.html">Nossa Equipe</a></li>
+      </ul>
+    </nav>
+    <section id="home-mapa">
+      <div class="conteudo-central">
+        <h1 id="titulo-principal">Políticas de Controle e Incentivo a Natalidade no Mundo</h1>
+        <p>
+          Analisando as Políticas de Controle e Incentivo a Natalidade no Mundo.
+        </p>
+        <button id="btn-entrar">EXPLORAR ANÁLISE</button>
+      </div>
+    </section>
+
+    <section id="analise-global" class="secao-oculta">
+      <h2>📊 Análise Global: Tendências e Contrastes</h2>
+      <div class="container-graficos">
+        <div class="grafico-card">
+          <canvas id="graficoContinentes"></canvas>
+        </div>
+        <div class="grafico-card">
+          <canvas id="graficoContrastes"></canvas>
+        </div>
+      </div>
+      <p class="nota-dados">
+        Clique nos gráficos para revelar detalhes e comparar as políticas.
+      </p>
+    </section>
+
+    <section id="estudos-caso">
+      <h2>📍 Clique para Explorar a Pesquisa</h2>
+      <p class="introducao-pesquisa">
+        As políticas de controle e incentivo à natalidade são estratégias
+        governamentais para gerenciar o crescimento ou declínio populacional.
+        Explore nossa pesquisa detalhada abaixo.
+      </p>
+
+      <div class="container-casos">
+        <a href="china.html" class="caso-card-link">
+          <div class="caso-card" data-pais="china">
+            <h3>🇨🇳 Políticas de Controle</h3>
+            <p>
+              O objetivo de reduzir as taxas de natalidade. (China, Índia, etc.)
+            </p>
+            <span>Ver Pesquisa →</span>
+          </div>
+        </a>
+
+        <a href="franca.html" class="caso-card-link">
+          <div class="caso-card" data-pais="franca">
+            <h3>🇫🇷 Políticas de Incentivo</h3>
+            <p>
+              O objetivo de aumentar as taxas de natalidade. (França, Suécia,
+              etc.)
+            </p>
+            <span>Ver Pesquisa →</span>
+          </div>
+        </a>
+
+        <a href="japao.html" class="caso-card-link">
+          <div class="caso-card" data-pais="japao">
+            <h3>🇯🇵 Contexto Global</h3>
+            <p>
+              O desafio do inverno demográfico. (Japão, Coreia do Sul, Brasil.)
+            </p>
+            <span>Ver Pesquisa →</span>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>

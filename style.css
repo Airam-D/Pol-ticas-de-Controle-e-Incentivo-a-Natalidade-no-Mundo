@@ -1,0 +1,240 @@
+/* Estilos Base */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background-color: #121212;
+  color: #f0f0f0;
+  overflow-x: hidden;
+}
+
+/* --- Barra de Navegação --- */
+.navbar-principal {
+  background-color: #1a1a1a;
+  padding: 15px 0;
+  border-bottom: 2px solid #4caf50;
+  width: 100%;
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 1000;
+}
+
+.navbar-principal ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.navbar-principal a {
+  color: #f0f0f0;
+  text-decoration: none;
+  font-size: 1.1em;
+  font-weight: 500;
+  padding: 5px 10px;
+  border-radius: 5px;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+.navbar-principal a:hover,
+.navbar-principal a.active {
+  background-color: #4caf50;
+  color: #121212;
+}
+
+/* --- ESTILO DO ÍCONE HOME (ESTAVA FALTANDO) --- */
+#icone-home {
+  position: fixed;
+  top: 80px; /* Abaixo da navbar */
+  left: 30px;
+  font-size: 2.5em;
+  cursor: pointer;
+  z-index: 999;
+  color: #4caf50;
+  text-decoration: none;
+}
+
+#icone-home:hover {
+  transform: scale(1.1);
+  color: #66bb6a;
+}
+
+/* --- Seção Home --- */
+#home-mapa {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  background-color: #1a1a1a;
+  padding-top: 60px; /* Compensa a navbar */
+}
+
+.conteudo-central {
+  max-width: 800px;
+  padding: 20px;
+}
+
+#titulo-principal {
+  font-size: 3.5em;
+  margin-bottom: 20px;
+  color: #4caf50;
+  border-bottom: 3px solid rgba(76, 175, 80, 0.5);
+  display: inline-block;
+  min-height: 1.2em; /* Garante espaço para o texto */
+}
+
+p {
+  font-size: 1.2em;
+  margin-bottom: 40px;
+  opacity: 0.8;
+}
+
+#btn-entrar {
+  padding: 15px 30px;
+  font-size: 1.1em;
+  background-color: #4caf50;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s, transform 0.2s;
+}
+
+#btn-entrar:hover {
+  background-color: #45a049;
+  transform: scale(1.05);
+}
+
+/* --- Seção Análise Global (Gráficos) --- */
+#analise-global {
+  min-height: 100vh;
+  padding: 100px 50px;
+  background-color: #121212;
+  text-align: center;
+}
+
+#analise-global h2 {
+  font-size: 2.5em;
+  margin-bottom: 50px;
+  color: #f0f0f0;
+}
+
+.secao-oculta {
+  opacity: 0;
+  pointer-events: none;
+}
+
+.container-graficos {
+  display: flex;
+  justify-content: space-around;
+  gap: 40px;
+  margin-bottom: 50px;
+  flex-wrap: wrap;
+}
+
+.grafico-card {
+  flex: 1;
+  min-width: 400px;
+  max-width: 500px;
+  background-color: #1e1e1e;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.5);
+  transition: transform 0.3s;
+}
+
+.grafico-card:hover {
+  transform: translateY(-5px);
+}
+
+.grafico-card h3 {
+  color: #4caf50;
+  margin-bottom: 20px;
+}
+
+.nota-dados {
+  font-style: italic;
+  opacity: 0.7;
+}
+
+/* --- Seção Estudos de Caso (Links) --- */
+#estudos-caso {
+  min-height: 80vh;
+  padding: 80px 50px;
+  background-color: #242424;
+  text-align: center;
+  color: #f0f0f0;
+}
+
+#estudos-caso h2 {
+  font-size: 2.5em;
+  margin-bottom: 20px;
+  color: #4caf50;
+}
+
+.introducao-pesquisa {
+  font-size: 1.1em;
+  max-width: 800px;
+  margin: 0 auto 50px;
+  opacity: 0.9;
+  line-height: 1.6;
+}
+
+.container-casos {
+  max-width: 1200px;
+  margin: 0 auto;
+  text-align: left;
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.caso-card-link {
+  text-decoration: none;
+  color: #f0f0f0;
+  flex: 1;
+  min-width: 300px;
+  max-width: 350px;
+}
+
+.caso-card {
+  background-color: #1a1a1a;
+  border-radius: 8px;
+  margin-bottom: 15px;
+  overflow: hidden;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.4);
+  transition: box-shadow 0.3s, transform 0.3s;
+  padding: 25px;
+  height: 100%;
+}
+
+.caso-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 6px 15px rgba(76, 175, 80, 0.3);
+}
+
+.caso-card h3 {
+  font-size: 1.5em;
+  color: #4caf50;
+  margin-bottom: 15px;
+}
+
+.caso-card p {
+  font-size: 1em;
+  margin-bottom: 20px;
+  opacity: 0.8;
+}
+
+.caso-card span {
+  font-weight: bold;
+  color: #ffce56;
+  font-size: 1.1em;
+}
